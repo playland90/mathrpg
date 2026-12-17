@@ -1,0 +1,1690 @@
+{
+  "title": "수학 RPG 어드벤처 2.0 Asset Manifest",
+  "generatedAt": "2026-12-17T06:56:20.746Z",
+  "totalFiles": 160,
+  "motionPairCount": 40,
+  "motionPairs": [
+    {
+      "id": "boss/boss_king_slime",
+      "name": "킹 블루 슬라임",
+      "idle": "boss/boss_king_slime_idle.png",
+      "atk": "boss/boss_king_slime_atk.png"
+    },
+    {
+      "id": "boss/boss_goblin_chief",
+      "name": "고블린 족장",
+      "idle": "boss/boss_goblin_chief_idle.png",
+      "atk": "boss/boss_goblin_chief_atk.png"
+    },
+    {
+      "id": "boss/boss_treant",
+      "name": "숲의 트렌트",
+      "idle": "boss/boss_treant_idle.png",
+      "atk": "boss/boss_treant_atk.png"
+    },
+    {
+      "id": "boss/boss_orc_lord",
+      "name": "오크 군주",
+      "idle": "boss/boss_orc_lord_idle.png",
+      "atk": "boss/boss_orc_lord_atk.png"
+    },
+    {
+      "id": "boss/boss_rune_golem",
+      "name": "고대 룬 골렘",
+      "idle": "boss/boss_rune_golem_idle.png",
+      "atk": "boss/boss_rune_golem_atk.png"
+    },
+    {
+      "id": "boss/boss_crystal_dragon",
+      "name": "수정 드래곤",
+      "idle": "boss/boss_crystal_dragon_idle.png",
+      "atk": "boss/boss_crystal_dragon_atk.png"
+    },
+    {
+      "id": "boss/boss_dark_knight",
+      "name": "암흑 기사단장",
+      "idle": "boss/boss_dark_knight_idle.png",
+      "atk": "boss/boss_dark_knight_atk.png"
+    },
+    {
+      "id": "boss/boss_demon_lord",
+      "name": "수학의 마왕",
+      "idle": "boss/boss_demon_lord_idle.png",
+      "atk": "boss/boss_demon_lord_atk.png"
+    },
+    {
+      "id": "char/gear/arc_t2",
+      "name": "궁수 T2 사냥꾼",
+      "idle": "char/gear/arc_t2_idle.png",
+      "atk": "char/gear/arc_t2_atk.png"
+    },
+    {
+      "id": "char/gear/arc_t3",
+      "name": "궁수 T3 미스릴",
+      "idle": "char/gear/arc_t3_idle.png",
+      "atk": "char/gear/arc_t3_atk.png"
+    },
+    {
+      "id": "char/gear/arc_t4",
+      "name": "궁수 T4 폭풍 영웅",
+      "idle": "char/gear/arc_t4_idle.png",
+      "atk": "char/gear/arc_t4_atk.png"
+    },
+    {
+      "id": "char/gear/arc_t5",
+      "name": "궁수 T5 천공",
+      "idle": "char/gear/arc_t5_idle.png",
+      "atk": "char/gear/arc_t5_atk.png"
+    },
+    {
+      "id": "char/gear/mer_t2",
+      "name": "상인 T2 여행자",
+      "idle": "char/gear/mer_t2_idle.png",
+      "atk": "char/gear/mer_t2_atk.png"
+    },
+    {
+      "id": "char/gear/mer_t3",
+      "name": "상인 T3 비단",
+      "idle": "char/gear/mer_t3_idle.png",
+      "atk": "char/gear/mer_t3_atk.png"
+    },
+    {
+      "id": "char/gear/mer_t4",
+      "name": "상인 T4 왕실 거상",
+      "idle": "char/gear/mer_t4_idle.png",
+      "atk": "char/gear/mer_t4_atk.png"
+    },
+    {
+      "id": "char/gear/mer_t5",
+      "name": "상인 T5 황금 제왕",
+      "idle": "char/gear/mer_t5_idle.png",
+      "atk": "char/gear/mer_t5_atk.png"
+    },
+    {
+      "id": "char/gear/war_t2",
+      "name": "전사 T2 강철",
+      "idle": "char/gear/war_t2_idle.png",
+      "atk": "char/gear/war_t2_atk.png"
+    },
+    {
+      "id": "char/gear/war_t3",
+      "name": "전사 T3 미스릴",
+      "idle": "char/gear/war_t3_idle.png",
+      "atk": "char/gear/war_t3_atk.png"
+    },
+    {
+      "id": "char/gear/war_t4",
+      "name": "전사 T4 태양 영웅",
+      "idle": "char/gear/war_t4_idle.png",
+      "atk": "char/gear/war_t4_atk.png"
+    },
+    {
+      "id": "char/gear/war_t5",
+      "name": "전사 T5 드래곤",
+      "idle": "char/gear/war_t5_idle.png",
+      "atk": "char/gear/war_t5_atk.png"
+    },
+    {
+      "id": "char/gear/mage_t2",
+      "name": "마법사 T2 견습",
+      "idle": "char/gear/mage_t2_idle.png",
+      "atk": "char/gear/mage_t2_atk.png"
+    },
+    {
+      "id": "char/gear/mage_t3",
+      "name": "마법사 T3 별빛",
+      "idle": "char/gear/mage_t3_idle.png",
+      "atk": "char/gear/mage_t3_atk.png"
+    },
+    {
+      "id": "char/gear/mage_t4",
+      "name": "마법사 T4 영웅",
+      "idle": "char/gear/mage_t4_idle.png",
+      "atk": "char/gear/mage_t4_atk.png"
+    },
+    {
+      "id": "char/gear/mage_t5",
+      "name": "마법사 T5 은하수",
+      "idle": "char/gear/mage_t5_idle.png",
+      "atk": "char/gear/mage_t5_atk.png"
+    },
+    {
+      "id": "monster/mon_mouse",
+      "name": "들쥐",
+      "idle": "monster/mon_mouse_idle.png",
+      "atk": "monster/mon_mouse_atk.png"
+    },
+    {
+      "id": "monster/mon_slime",
+      "name": "초록 슬라임",
+      "idle": "monster/mon_slime_idle.png",
+      "atk": "monster/mon_slime_atk.png"
+    },
+    {
+      "id": "monster/mon_boar",
+      "name": "가시 멧돼지",
+      "idle": "monster/mon_boar_idle.png",
+      "atk": "monster/mon_boar_atk.png"
+    },
+    {
+      "id": "monster/mon_goblin",
+      "name": "고블린",
+      "idle": "monster/mon_goblin_idle.png",
+      "atk": "monster/mon_goblin_atk.png"
+    },
+    {
+      "id": "monster/mon_bat",
+      "name": "동굴 박쥐",
+      "idle": "monster/mon_bat_idle.png",
+      "atk": "monster/mon_bat_atk.png"
+    },
+    {
+      "id": "monster/mon_skeleton",
+      "name": "해골 병사",
+      "idle": "monster/mon_skeleton_idle.png",
+      "atk": "monster/mon_skeleton_atk.png"
+    },
+    {
+      "id": "monster/mon_golem",
+      "name": "바위 골렘",
+      "idle": "monster/mon_golem_idle.png",
+      "atk": "monster/mon_golem_atk.png"
+    },
+    {
+      "id": "monster/mon_gargoyle",
+      "name": "어둠 가고일",
+      "idle": "monster/mon_gargoyle_idle.png",
+      "atk": "monster/mon_gargoyle_atk.png"
+    },
+    {
+      "id": "char/skin/sk_uniform",
+      "name": "학급 교복",
+      "idle": "char/skin/sk_uniform_idle.png",
+      "atk": "char/skin/sk_uniform_atk.png"
+    },
+    {
+      "id": "char/skin/sk_dino",
+      "name": "공룡 잠옷",
+      "idle": "char/skin/sk_dino_idle.png",
+      "atk": "char/skin/sk_dino_atk.png"
+    },
+    {
+      "id": "char/skin/sk_cat",
+      "name": "치즈 고양이 후드",
+      "idle": "char/skin/sk_cat_idle.png",
+      "atk": "char/skin/sk_cat_atk.png"
+    },
+    {
+      "id": "char/skin/sk_astronaut",
+      "name": "우주비행사",
+      "idle": "char/skin/sk_astronaut_idle.png",
+      "atk": "char/skin/sk_astronaut_atk.png"
+    },
+    {
+      "id": "char/skin/sk_ninja",
+      "name": "그림자 닌자",
+      "idle": "char/skin/sk_ninja_idle.png",
+      "atk": "char/skin/sk_ninja_atk.png"
+    },
+    {
+      "id": "char/skin/sk_leek",
+      "name": "대파 검사",
+      "idle": "char/skin/sk_leek_idle.png",
+      "atk": "char/skin/sk_leek_atk.png"
+    },
+    {
+      "id": "char/skin/sk_math_king",
+      "name": "황금 수학왕",
+      "idle": "char/skin/sk_math_king_idle.png",
+      "atk": "char/skin/sk_math_king_atk.png"
+    },
+    {
+      "id": "char/gear/novice_t1",
+      "name": "초보자 T1",
+      "idle": "char/gear/novice_t1_idle.png",
+      "atk": "char/gear/novice_t1_atk.png"
+    }
+  ],
+  "assets": [
+    {
+      "path": "bg/bg_arena.png",
+      "name": "타임어택 경기장",
+      "category": "bg",
+      "width": 1280,
+      "height": 720,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "bg/bg_castle.png",
+      "name": "마왕성 성채",
+      "category": "bg",
+      "width": 1280,
+      "height": 720,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "bg/bg_cave.png",
+      "name": "수정 동굴",
+      "category": "bg",
+      "width": 1280,
+      "height": 720,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "bg/bg_forest.png",
+      "name": "초원의 숲",
+      "category": "bg",
+      "width": 1280,
+      "height": 720,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "bg/bg_ruins.png",
+      "name": "고대 유적",
+      "category": "bg",
+      "width": 1280,
+      "height": 720,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "bg/bg_sky_temple.png",
+      "name": "하늘 신전",
+      "category": "bg",
+      "width": 1280,
+      "height": 720,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "bg/bg_valley.png",
+      "name": "안개 계곡",
+      "category": "bg",
+      "width": 1280,
+      "height": 720,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "bg/bg_village.png",
+      "name": "마을 광장",
+      "category": "bg",
+      "width": 1280,
+      "height": 720,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_king_slime_idle.png",
+      "name": "킹 블루 슬라임 (대기)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_goblin_chief_idle.png",
+      "name": "고블린 족장 (대기)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_treant_idle.png",
+      "name": "숲의 트렌트 (대기)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_orc_lord_idle.png",
+      "name": "오크 군주 (대기)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_rune_golem_idle.png",
+      "name": "고대 룬 골렘 (대기)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_crystal_dragon_idle.png",
+      "name": "수정 드래곤 (대기)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_dark_knight_idle.png",
+      "name": "암흑 기사단장 (대기)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_demon_lord_idle.png",
+      "name": "수학의 마왕 (대기)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_king_slime_atk.png",
+      "name": "킹 블루 슬라임 (공격)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_goblin_chief_atk.png",
+      "name": "고블린 족장 (공격)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_treant_atk.png",
+      "name": "숲의 트렌트 (공격)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_orc_lord_atk.png",
+      "name": "오크 군주 (공격)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_rune_golem_atk.png",
+      "name": "고대 룬 골렘 (공격)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_crystal_dragon_atk.png",
+      "name": "수정 드래곤 (공격)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_dark_knight_atk.png",
+      "name": "암흑 기사단장 (공격)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "boss/boss_demon_lord_atk.png",
+      "name": "수학의 마왕 (공격)",
+      "category": "boss",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/arc_t2_idle.png",
+      "name": "궁수 T2 사냥꾼 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/arc_t3_idle.png",
+      "name": "궁수 T3 미스릴 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/arc_t4_idle.png",
+      "name": "궁수 T4 폭풍 영웅 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/arc_t5_idle.png",
+      "name": "궁수 T5 천공 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mer_t2_idle.png",
+      "name": "상인 T2 여행자 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mer_t3_idle.png",
+      "name": "상인 T3 비단 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mer_t4_idle.png",
+      "name": "상인 T4 왕실 거상 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mer_t5_idle.png",
+      "name": "상인 T5 황금 제왕 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/arc_t2_atk.png",
+      "name": "궁수 T2 사냥꾼 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/arc_t3_atk.png",
+      "name": "궁수 T3 미스릴 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/arc_t4_atk.png",
+      "name": "궁수 T4 폭풍 영웅 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/arc_t5_atk.png",
+      "name": "궁수 T5 천공 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mer_t2_atk.png",
+      "name": "상인 T2 여행자 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mer_t3_atk.png",
+      "name": "상인 T3 비단 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mer_t4_atk.png",
+      "name": "상인 T4 왕실 거상 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mer_t5_atk.png",
+      "name": "상인 T5 황금 제왕 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/war_t2_idle.png",
+      "name": "전사 T2 강철 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/war_t3_idle.png",
+      "name": "전사 T3 미스릴 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/war_t4_idle.png",
+      "name": "전사 T4 태양 영웅 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/war_t5_idle.png",
+      "name": "전사 T5 드래곤 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mage_t2_idle.png",
+      "name": "마법사 T2 견습 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mage_t3_idle.png",
+      "name": "마법사 T3 별빛 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mage_t4_idle.png",
+      "name": "마법사 T4 영웅 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mage_t5_idle.png",
+      "name": "마법사 T5 은하수 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/war_t2_atk.png",
+      "name": "전사 T2 강철 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/war_t3_atk.png",
+      "name": "전사 T3 미스릴 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/war_t4_atk.png",
+      "name": "전사 T4 태양 영웅 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/war_t5_atk.png",
+      "name": "전사 T5 드래곤 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mage_t2_atk.png",
+      "name": "마법사 T2 견습 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mage_t3_atk.png",
+      "name": "마법사 T3 별빛 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mage_t4_atk.png",
+      "name": "마법사 T4 영웅 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/mage_t5_atk.png",
+      "name": "마법사 T5 은하수 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "icon/gear_wood_sword.png",
+      "name": "나무 검",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/gear_steel_sword.png",
+      "name": "강철 검",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/gear_mithril_staff.png",
+      "name": "미스릴 지팡이",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/gear_dragon_sword.png",
+      "name": "드래곤 대검",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/gear_cloth_tunic.png",
+      "name": "모험가 천 옷",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/gear_steel_armor.png",
+      "name": "강철 갑옷",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/gear_hero_helm.png",
+      "name": "영웅 투구",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/gear_magic_ring.png",
+      "name": "마법 반지",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/item_gold.png",
+      "name": "골드 주머니",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/item_stone.png",
+      "name": "강화석",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/item_potion.png",
+      "name": "회복 물약",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/item_protect.png",
+      "name": "보호 주문서",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/item_hint.png",
+      "name": "힌트 스크롤",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/item_chest.png",
+      "name": "보물상자 아이콘",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/item_stamp.png",
+      "name": "선생님 칭찬 도장",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "icon/item_lock.png",
+      "name": "자물쇠",
+      "category": "icon",
+      "width": 128,
+      "height": 128,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_mushroom_idle.png",
+      "name": "버섯 요정 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_scorpion_idle.png",
+      "name": "사막 전갈 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_crystal_crab_idle.png",
+      "name": "수정 게 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_eyeball_idle.png",
+      "name": "마법사 외눈박이 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_yeti_idle.png",
+      "name": "아기 설인 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_lava_imp_idle.png",
+      "name": "용암 임프 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_mimic_idle.png",
+      "name": "보물상자 미믹 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_phantom_idle.png",
+      "name": "그림자 유령 기사 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_mouse_idle.png",
+      "name": "들쥐 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_slime_idle.png",
+      "name": "초록 슬라임 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_boar_idle.png",
+      "name": "가시 멧돼지 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_goblin_idle.png",
+      "name": "고블린 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_bat_idle.png",
+      "name": "동굴 박쥐 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_skeleton_idle.png",
+      "name": "해골 병사 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_golem_idle.png",
+      "name": "바위 골렘 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_gargoyle_idle.png",
+      "name": "어둠 가고일 (대기)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_mouse_atk.png",
+      "name": "들쥐 (공격)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_slime_atk.png",
+      "name": "초록 슬라임 (공격)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_boar_atk.png",
+      "name": "가시 멧돼지 (공격)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_goblin_atk.png",
+      "name": "고블린 (공격)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_bat_atk.png",
+      "name": "동굴 박쥐 (공격)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_skeleton_atk.png",
+      "name": "해골 병사 (공격)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_golem_atk.png",
+      "name": "바위 골렘 (공격)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "monster/mon_gargoyle_atk.png",
+      "name": "어둠 가고일 (공격)",
+      "category": "monster",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "npc/npc_guild_master.png",
+      "name": "길드장",
+      "category": "npc",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "npc/npc_blacksmith.png",
+      "name": "대장장이",
+      "category": "npc",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "npc/npc_boutique.png",
+      "name": "코디 재단사",
+      "category": "npc",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "npc/npc_priestess.png",
+      "name": "전직 신전 사제",
+      "category": "npc",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "npc/npc_ta_announcer.png",
+      "name": "타임어택 진행요원",
+      "category": "npc",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "npc/npc_potion_shop.png",
+      "name": "물약 상인",
+      "category": "npc",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "npc/npc_teacher.png",
+      "name": "학급 담당 선생님",
+      "category": "npc",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "npc/npc_librarian.png",
+      "name": "기억의 탑 사서",
+      "category": "npc",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "pet/pet_slime.png",
+      "name": "아기 블루 슬라임",
+      "category": "pet",
+      "width": 128,
+      "height": 128,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "pet/pet_cat.png",
+      "name": "치즈 고양이",
+      "category": "pet",
+      "width": 128,
+      "height": 128,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "pet/pet_shiba.png",
+      "name": "시바 강아지",
+      "category": "pet",
+      "width": 128,
+      "height": 128,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "pet/pet_penguin.png",
+      "name": "아기 펭귄",
+      "category": "pet",
+      "width": 128,
+      "height": 128,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "pet/pet_owl.png",
+      "name": "지혜의 부엉이",
+      "category": "pet",
+      "width": 128,
+      "height": 128,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "pet/pet_robot.png",
+      "name": "미니 픽셀 로봇",
+      "category": "pet",
+      "width": 128,
+      "height": 128,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "pet/pet_dragon.png",
+      "name": "아기 레드 드래곤",
+      "category": "pet",
+      "width": 128,
+      "height": 128,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "pet/pet_phoenix.png",
+      "name": "황금 피닉스",
+      "category": "pet",
+      "width": 128,
+      "height": 128,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "prop/prop_spring.png",
+      "name": "회복의 샘",
+      "category": "prop",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "prop/prop_chest_closed.png",
+      "name": "닫힌 보물상자",
+      "category": "prop",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "prop/prop_chest_open.png",
+      "name": "열린 보물상자",
+      "category": "prop",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "prop/prop_campfire.png",
+      "name": "휴식 모닥불",
+      "category": "prop",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "prop/prop_altar.png",
+      "name": "룬 축복 제단",
+      "category": "prop",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "prop/prop_boss_portal.png",
+      "name": "보스 포털 게이트",
+      "category": "prop",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "prop/prop_trophy.png",
+      "name": "타임어택 트로피",
+      "category": "prop",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "prop/prop_mystery_cube.png",
+      "name": "황금 미스터리 큐브",
+      "category": "prop",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_uniform_idle.png",
+      "name": "학급 교복 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_tracksuit_idle.png",
+      "name": "운동회 체육복 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_raincoat_idle.png",
+      "name": "노란 우비 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_explorer_idle.png",
+      "name": "정글 탐험가 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_dino_idle.png",
+      "name": "공룡 잠옷 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_cat_idle.png",
+      "name": "치즈 고양이 후드 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_bunny_idle.png",
+      "name": "분홍 토끼 파자마 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_bear_idle.png",
+      "name": "곰돌이 점퍼 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_astronaut_idle.png",
+      "name": "우주비행사 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_hanbok_idle.png",
+      "name": "전통 한복 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_ninja_idle.png",
+      "name": "그림자 닌자 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_pirate_idle.png",
+      "name": "해적 선장 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_leek_idle.png",
+      "name": "대파 검사 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_carrot_idle.png",
+      "name": "당근 궁수 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_math_king_idle.png",
+      "name": "황금 수학왕 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_demon_conq_idle.png",
+      "name": "마왕 정복자 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/novice_t1_idle.png",
+      "name": "초보자 T1 (대기)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_chef_idle.png",
+      "name": "꼬마 셰프 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_painter_idle.png",
+      "name": "꼬마 화가 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_magic_student_idle.png",
+      "name": "마법학교 학생 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_penguin_idle.png",
+      "name": "펭귄 수트 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_cyber_knight_idle.png",
+      "name": "네온 사이버 기사 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_speedrunner_idle.png",
+      "name": "빛의 스피드러너 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_grand_sage_idle.png",
+      "name": "지혜의 대현자 (대기)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/gear/novice_t1_atk.png",
+      "name": "초보자 T1 (공격)",
+      "category": "gear",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_uniform_atk.png",
+      "name": "학급 교복 (공격)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_dino_atk.png",
+      "name": "공룡 잠옷 (공격)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_cat_atk.png",
+      "name": "치즈 고양이 후드 (공격)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_astronaut_atk.png",
+      "name": "우주비행사 (공격)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_ninja_atk.png",
+      "name": "그림자 닌자 (공격)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_leek_atk.png",
+      "name": "대파 검사 (공격)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "char/skin/sk_math_king_atk.png",
+      "name": "황금 수학왕 (공격)",
+      "category": "skin",
+      "width": 256,
+      "height": 256,
+      "align": "bottom",
+      "edited": false
+    },
+    {
+      "path": "vfx/vfx_slash_basic.png",
+      "name": "기본 검기",
+      "category": "vfx",
+      "width": 256,
+      "height": 256,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "vfx/vfx_slash_fire.png",
+      "name": "화염 참격",
+      "category": "vfx",
+      "width": 256,
+      "height": 256,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "vfx/vfx_fireball.png",
+      "name": "마법 화염구",
+      "category": "vfx",
+      "width": 256,
+      "height": 256,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "vfx/vfx_meteor.png",
+      "name": "아케인 메테오 폭발",
+      "category": "vfx",
+      "width": 256,
+      "height": 256,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "vfx/vfx_wind_arrow.png",
+      "name": "바람 화살 궤적",
+      "category": "vfx",
+      "width": 256,
+      "height": 256,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "vfx/vfx_coin_burst.png",
+      "name": "골드 코인 폭발",
+      "category": "vfx",
+      "width": 256,
+      "height": 256,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "vfx/vfx_shield.png",
+      "name": "마력 육각 방어막",
+      "category": "vfx",
+      "width": 256,
+      "height": 256,
+      "align": "center",
+      "edited": false
+    },
+    {
+      "path": "vfx/vfx_crit_spark.png",
+      "name": "치명타 히트 스파크",
+      "category": "vfx",
+      "width": 256,
+      "height": 256,
+      "align": "center",
+      "edited": false
+    }
+  ]
+}
