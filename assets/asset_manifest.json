@@ -7,247 +7,247 @@
     {
       "id": "boss/boss_king_slime",
       "name": "킹 블루 슬라임",
-      "idle": "boss/boss_king_slime_idle.png",
-      "atk": "boss/boss_king_slime_atk.png"
+      "idle": "boss/boss_king_slime_idle.webp",
+      "atk": "boss/boss_king_slime_atk.webp"
     },
     {
       "id": "boss/boss_goblin_chief",
       "name": "고블린 족장",
-      "idle": "boss/boss_goblin_chief_idle.png",
-      "atk": "boss/boss_goblin_chief_atk.png"
+      "idle": "boss/boss_goblin_chief_idle.webp",
+      "atk": "boss/boss_goblin_chief_atk.webp"
     },
     {
       "id": "boss/boss_treant",
       "name": "숲의 트렌트",
-      "idle": "boss/boss_treant_idle.png",
-      "atk": "boss/boss_treant_atk.png"
+      "idle": "boss/boss_treant_idle.webp",
+      "atk": "boss/boss_treant_atk.webp"
     },
     {
       "id": "boss/boss_orc_lord",
       "name": "오크 군주",
-      "idle": "boss/boss_orc_lord_idle.png",
-      "atk": "boss/boss_orc_lord_atk.png"
+      "idle": "boss/boss_orc_lord_idle.webp",
+      "atk": "boss/boss_orc_lord_atk.webp"
     },
     {
       "id": "boss/boss_rune_golem",
       "name": "고대 룬 골렘",
-      "idle": "boss/boss_rune_golem_idle.png",
-      "atk": "boss/boss_rune_golem_atk.png"
+      "idle": "boss/boss_rune_golem_idle.webp",
+      "atk": "boss/boss_rune_golem_atk.webp"
     },
     {
       "id": "boss/boss_crystal_dragon",
       "name": "수정 드래곤",
-      "idle": "boss/boss_crystal_dragon_idle.png",
-      "atk": "boss/boss_crystal_dragon_atk.png"
+      "idle": "boss/boss_crystal_dragon_idle.webp",
+      "atk": "boss/boss_crystal_dragon_atk.webp"
     },
     {
       "id": "boss/boss_dark_knight",
       "name": "암흑 기사단장",
-      "idle": "boss/boss_dark_knight_idle.png",
-      "atk": "boss/boss_dark_knight_atk.png"
+      "idle": "boss/boss_dark_knight_idle.webp",
+      "atk": "boss/boss_dark_knight_atk.webp"
     },
     {
       "id": "boss/boss_demon_lord",
       "name": "수학의 마왕",
-      "idle": "boss/boss_demon_lord_idle.png",
-      "atk": "boss/boss_demon_lord_atk.png"
+      "idle": "boss/boss_demon_lord_idle.webp",
+      "atk": "boss/boss_demon_lord_atk.webp"
     },
     {
       "id": "char/gear/arc_t2",
       "name": "궁수 T2 사냥꾼",
-      "idle": "char/gear/arc_t2_idle.png",
-      "atk": "char/gear/arc_t2_atk.png"
+      "idle": "char/gear/arc_t2_idle.webp",
+      "atk": "char/gear/arc_t2_atk.webp"
     },
     {
       "id": "char/gear/arc_t3",
       "name": "궁수 T3 미스릴",
-      "idle": "char/gear/arc_t3_idle.png",
-      "atk": "char/gear/arc_t3_atk.png"
+      "idle": "char/gear/arc_t3_idle.webp",
+      "atk": "char/gear/arc_t3_atk.webp"
     },
     {
       "id": "char/gear/arc_t4",
       "name": "궁수 T4 폭풍 영웅",
-      "idle": "char/gear/arc_t4_idle.png",
-      "atk": "char/gear/arc_t4_atk.png"
+      "idle": "char/gear/arc_t4_idle.webp",
+      "atk": "char/gear/arc_t4_atk.webp"
     },
     {
       "id": "char/gear/arc_t5",
       "name": "궁수 T5 천공",
-      "idle": "char/gear/arc_t5_idle.png",
-      "atk": "char/gear/arc_t5_atk.png"
+      "idle": "char/gear/arc_t5_idle.webp",
+      "atk": "char/gear/arc_t5_atk.webp"
     },
     {
       "id": "char/gear/mer_t2",
       "name": "상인 T2 여행자",
-      "idle": "char/gear/mer_t2_idle.png",
-      "atk": "char/gear/mer_t2_atk.png"
+      "idle": "char/gear/mer_t2_idle.webp",
+      "atk": "char/gear/mer_t2_atk.webp"
     },
     {
       "id": "char/gear/mer_t3",
       "name": "상인 T3 비단",
-      "idle": "char/gear/mer_t3_idle.png",
-      "atk": "char/gear/mer_t3_atk.png"
+      "idle": "char/gear/mer_t3_idle.webp",
+      "atk": "char/gear/mer_t3_atk.webp"
     },
     {
       "id": "char/gear/mer_t4",
       "name": "상인 T4 왕실 거상",
-      "idle": "char/gear/mer_t4_idle.png",
-      "atk": "char/gear/mer_t4_atk.png"
+      "idle": "char/gear/mer_t4_idle.webp",
+      "atk": "char/gear/mer_t4_atk.webp"
     },
     {
       "id": "char/gear/mer_t5",
       "name": "상인 T5 황금 제왕",
-      "idle": "char/gear/mer_t5_idle.png",
-      "atk": "char/gear/mer_t5_atk.png"
+      "idle": "char/gear/mer_t5_idle.webp",
+      "atk": "char/gear/mer_t5_atk.webp"
     },
     {
       "id": "char/gear/war_t2",
       "name": "전사 T2 강철",
-      "idle": "char/gear/war_t2_idle.png",
-      "atk": "char/gear/war_t2_atk.png"
+      "idle": "char/gear/war_t2_idle.webp",
+      "atk": "char/gear/war_t2_atk.webp"
     },
     {
       "id": "char/gear/war_t3",
       "name": "전사 T3 미스릴",
-      "idle": "char/gear/war_t3_idle.png",
-      "atk": "char/gear/war_t3_atk.png"
+      "idle": "char/gear/war_t3_idle.webp",
+      "atk": "char/gear/war_t3_atk.webp"
     },
     {
       "id": "char/gear/war_t4",
       "name": "전사 T4 태양 영웅",
-      "idle": "char/gear/war_t4_idle.png",
-      "atk": "char/gear/war_t4_atk.png"
+      "idle": "char/gear/war_t4_idle.webp",
+      "atk": "char/gear/war_t4_atk.webp"
     },
     {
       "id": "char/gear/war_t5",
       "name": "전사 T5 드래곤",
-      "idle": "char/gear/war_t5_idle.png",
-      "atk": "char/gear/war_t5_atk.png"
+      "idle": "char/gear/war_t5_idle.webp",
+      "atk": "char/gear/war_t5_atk.webp"
     },
     {
       "id": "char/gear/mage_t2",
       "name": "마법사 T2 견습",
-      "idle": "char/gear/mage_t2_idle.png",
-      "atk": "char/gear/mage_t2_atk.png"
+      "idle": "char/gear/mage_t2_idle.webp",
+      "atk": "char/gear/mage_t2_atk.webp"
     },
     {
       "id": "char/gear/mage_t3",
       "name": "마법사 T3 별빛",
-      "idle": "char/gear/mage_t3_idle.png",
-      "atk": "char/gear/mage_t3_atk.png"
+      "idle": "char/gear/mage_t3_idle.webp",
+      "atk": "char/gear/mage_t3_atk.webp"
     },
     {
       "id": "char/gear/mage_t4",
       "name": "마법사 T4 영웅",
-      "idle": "char/gear/mage_t4_idle.png",
-      "atk": "char/gear/mage_t4_atk.png"
+      "idle": "char/gear/mage_t4_idle.webp",
+      "atk": "char/gear/mage_t4_atk.webp"
     },
     {
       "id": "char/gear/mage_t5",
       "name": "마법사 T5 은하수",
-      "idle": "char/gear/mage_t5_idle.png",
-      "atk": "char/gear/mage_t5_atk.png"
+      "idle": "char/gear/mage_t5_idle.webp",
+      "atk": "char/gear/mage_t5_atk.webp"
     },
     {
       "id": "monster/mon_mouse",
       "name": "들쥐",
-      "idle": "monster/mon_mouse_idle.png",
-      "atk": "monster/mon_mouse_atk.png"
+      "idle": "monster/mon_mouse_idle.webp",
+      "atk": "monster/mon_mouse_atk.webp"
     },
     {
       "id": "monster/mon_slime",
       "name": "초록 슬라임",
-      "idle": "monster/mon_slime_idle.png",
-      "atk": "monster/mon_slime_atk.png"
+      "idle": "monster/mon_slime_idle.webp",
+      "atk": "monster/mon_slime_atk.webp"
     },
     {
       "id": "monster/mon_boar",
       "name": "가시 멧돼지",
-      "idle": "monster/mon_boar_idle.png",
-      "atk": "monster/mon_boar_atk.png"
+      "idle": "monster/mon_boar_idle.webp",
+      "atk": "monster/mon_boar_atk.webp"
     },
     {
       "id": "monster/mon_goblin",
       "name": "고블린",
-      "idle": "monster/mon_goblin_idle.png",
-      "atk": "monster/mon_goblin_atk.png"
+      "idle": "monster/mon_goblin_idle.webp",
+      "atk": "monster/mon_goblin_atk.webp"
     },
     {
       "id": "monster/mon_bat",
       "name": "동굴 박쥐",
-      "idle": "monster/mon_bat_idle.png",
-      "atk": "monster/mon_bat_atk.png"
+      "idle": "monster/mon_bat_idle.webp",
+      "atk": "monster/mon_bat_atk.webp"
     },
     {
       "id": "monster/mon_skeleton",
       "name": "해골 병사",
-      "idle": "monster/mon_skeleton_idle.png",
-      "atk": "monster/mon_skeleton_atk.png"
+      "idle": "monster/mon_skeleton_idle.webp",
+      "atk": "monster/mon_skeleton_atk.webp"
     },
     {
       "id": "monster/mon_golem",
       "name": "바위 골렘",
-      "idle": "monster/mon_golem_idle.png",
-      "atk": "monster/mon_golem_atk.png"
+      "idle": "monster/mon_golem_idle.webp",
+      "atk": "monster/mon_golem_atk.webp"
     },
     {
       "id": "monster/mon_gargoyle",
       "name": "어둠 가고일",
-      "idle": "monster/mon_gargoyle_idle.png",
-      "atk": "monster/mon_gargoyle_atk.png"
+      "idle": "monster/mon_gargoyle_idle.webp",
+      "atk": "monster/mon_gargoyle_atk.webp"
     },
     {
       "id": "char/skin/sk_uniform",
       "name": "학급 교복",
-      "idle": "char/skin/sk_uniform_idle.png",
-      "atk": "char/skin/sk_uniform_atk.png"
+      "idle": "char/skin/sk_uniform_idle.webp",
+      "atk": "char/skin/sk_uniform_atk.webp"
     },
     {
       "id": "char/skin/sk_dino",
       "name": "공룡 잠옷",
-      "idle": "char/skin/sk_dino_idle.png",
-      "atk": "char/skin/sk_dino_atk.png"
+      "idle": "char/skin/sk_dino_idle.webp",
+      "atk": "char/skin/sk_dino_atk.webp"
     },
     {
       "id": "char/skin/sk_cat",
       "name": "치즈 고양이 후드",
-      "idle": "char/skin/sk_cat_idle.png",
-      "atk": "char/skin/sk_cat_atk.png"
+      "idle": "char/skin/sk_cat_idle.webp",
+      "atk": "char/skin/sk_cat_atk.webp"
     },
     {
       "id": "char/skin/sk_astronaut",
       "name": "우주비행사",
-      "idle": "char/skin/sk_astronaut_idle.png",
-      "atk": "char/skin/sk_astronaut_atk.png"
+      "idle": "char/skin/sk_astronaut_idle.webp",
+      "atk": "char/skin/sk_astronaut_atk.webp"
     },
     {
       "id": "char/skin/sk_ninja",
       "name": "그림자 닌자",
-      "idle": "char/skin/sk_ninja_idle.png",
-      "atk": "char/skin/sk_ninja_atk.png"
+      "idle": "char/skin/sk_ninja_idle.webp",
+      "atk": "char/skin/sk_ninja_atk.webp"
     },
     {
       "id": "char/skin/sk_leek",
       "name": "대파 검사",
-      "idle": "char/skin/sk_leek_idle.png",
-      "atk": "char/skin/sk_leek_atk.png"
+      "idle": "char/skin/sk_leek_idle.webp",
+      "atk": "char/skin/sk_leek_atk.webp"
     },
     {
       "id": "char/skin/sk_math_king",
       "name": "황금 수학왕",
-      "idle": "char/skin/sk_math_king_idle.png",
-      "atk": "char/skin/sk_math_king_atk.png"
+      "idle": "char/skin/sk_math_king_idle.webp",
+      "atk": "char/skin/sk_math_king_atk.webp"
     },
     {
       "id": "char/gear/novice_t1",
       "name": "초보자 T1",
-      "idle": "char/gear/novice_t1_idle.png",
-      "atk": "char/gear/novice_t1_atk.png"
+      "idle": "char/gear/novice_t1_idle.webp",
+      "atk": "char/gear/novice_t1_atk.webp"
     }
   ],
   "assets": [
     {
-      "path": "bg/bg_arena.png",
+      "path": "bg/bg_arena.webp",
       "name": "타임어택 경기장",
       "category": "bg",
       "width": 1280,
@@ -256,7 +256,7 @@
       "edited": false
     },
     {
-      "path": "bg/bg_castle.png",
+      "path": "bg/bg_castle.webp",
       "name": "마왕성 성채",
       "category": "bg",
       "width": 1280,
@@ -265,7 +265,7 @@
       "edited": false
     },
     {
-      "path": "bg/bg_cave.png",
+      "path": "bg/bg_cave.webp",
       "name": "수정 동굴",
       "category": "bg",
       "width": 1280,
@@ -274,7 +274,7 @@
       "edited": false
     },
     {
-      "path": "bg/bg_forest.png",
+      "path": "bg/bg_forest.webp",
       "name": "초원의 숲",
       "category": "bg",
       "width": 1280,
@@ -283,7 +283,7 @@
       "edited": false
     },
     {
-      "path": "bg/bg_ruins.png",
+      "path": "bg/bg_ruins.webp",
       "name": "고대 유적",
       "category": "bg",
       "width": 1280,
@@ -292,7 +292,7 @@
       "edited": false
     },
     {
-      "path": "bg/bg_sky_temple.png",
+      "path": "bg/bg_sky_temple.webp",
       "name": "하늘 신전",
       "category": "bg",
       "width": 1280,
@@ -301,7 +301,7 @@
       "edited": false
     },
     {
-      "path": "bg/bg_valley.png",
+      "path": "bg/bg_valley.webp",
       "name": "안개 계곡",
       "category": "bg",
       "width": 1280,
@@ -310,7 +310,7 @@
       "edited": false
     },
     {
-      "path": "bg/bg_village.png",
+      "path": "bg/bg_village.webp",
       "name": "마을 광장",
       "category": "bg",
       "width": 1280,
@@ -319,7 +319,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_king_slime_idle.png",
+      "path": "boss/boss_king_slime_idle.webp",
       "name": "킹 블루 슬라임 (대기)",
       "category": "boss",
       "width": 256,
@@ -328,7 +328,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_goblin_chief_idle.png",
+      "path": "boss/boss_goblin_chief_idle.webp",
       "name": "고블린 족장 (대기)",
       "category": "boss",
       "width": 256,
@@ -337,7 +337,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_treant_idle.png",
+      "path": "boss/boss_treant_idle.webp",
       "name": "숲의 트렌트 (대기)",
       "category": "boss",
       "width": 256,
@@ -346,7 +346,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_orc_lord_idle.png",
+      "path": "boss/boss_orc_lord_idle.webp",
       "name": "오크 군주 (대기)",
       "category": "boss",
       "width": 256,
@@ -355,7 +355,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_rune_golem_idle.png",
+      "path": "boss/boss_rune_golem_idle.webp",
       "name": "고대 룬 골렘 (대기)",
       "category": "boss",
       "width": 256,
@@ -364,7 +364,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_crystal_dragon_idle.png",
+      "path": "boss/boss_crystal_dragon_idle.webp",
       "name": "수정 드래곤 (대기)",
       "category": "boss",
       "width": 256,
@@ -373,7 +373,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_dark_knight_idle.png",
+      "path": "boss/boss_dark_knight_idle.webp",
       "name": "암흑 기사단장 (대기)",
       "category": "boss",
       "width": 256,
@@ -382,7 +382,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_demon_lord_idle.png",
+      "path": "boss/boss_demon_lord_idle.webp",
       "name": "수학의 마왕 (대기)",
       "category": "boss",
       "width": 256,
@@ -391,7 +391,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_king_slime_atk.png",
+      "path": "boss/boss_king_slime_atk.webp",
       "name": "킹 블루 슬라임 (공격)",
       "category": "boss",
       "width": 256,
@@ -400,7 +400,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_goblin_chief_atk.png",
+      "path": "boss/boss_goblin_chief_atk.webp",
       "name": "고블린 족장 (공격)",
       "category": "boss",
       "width": 256,
@@ -409,7 +409,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_treant_atk.png",
+      "path": "boss/boss_treant_atk.webp",
       "name": "숲의 트렌트 (공격)",
       "category": "boss",
       "width": 256,
@@ -418,7 +418,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_orc_lord_atk.png",
+      "path": "boss/boss_orc_lord_atk.webp",
       "name": "오크 군주 (공격)",
       "category": "boss",
       "width": 256,
@@ -427,7 +427,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_rune_golem_atk.png",
+      "path": "boss/boss_rune_golem_atk.webp",
       "name": "고대 룬 골렘 (공격)",
       "category": "boss",
       "width": 256,
@@ -436,7 +436,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_crystal_dragon_atk.png",
+      "path": "boss/boss_crystal_dragon_atk.webp",
       "name": "수정 드래곤 (공격)",
       "category": "boss",
       "width": 256,
@@ -445,7 +445,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_dark_knight_atk.png",
+      "path": "boss/boss_dark_knight_atk.webp",
       "name": "암흑 기사단장 (공격)",
       "category": "boss",
       "width": 256,
@@ -454,7 +454,7 @@
       "edited": false
     },
     {
-      "path": "boss/boss_demon_lord_atk.png",
+      "path": "boss/boss_demon_lord_atk.webp",
       "name": "수학의 마왕 (공격)",
       "category": "boss",
       "width": 256,
@@ -463,7 +463,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/arc_t2_idle.png",
+      "path": "char/gear/arc_t2_idle.webp",
       "name": "궁수 T2 사냥꾼 (대기)",
       "category": "gear",
       "width": 256,
@@ -472,7 +472,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/arc_t3_idle.png",
+      "path": "char/gear/arc_t3_idle.webp",
       "name": "궁수 T3 미스릴 (대기)",
       "category": "gear",
       "width": 256,
@@ -481,7 +481,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/arc_t4_idle.png",
+      "path": "char/gear/arc_t4_idle.webp",
       "name": "궁수 T4 폭풍 영웅 (대기)",
       "category": "gear",
       "width": 256,
@@ -490,7 +490,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/arc_t5_idle.png",
+      "path": "char/gear/arc_t5_idle.webp",
       "name": "궁수 T5 천공 (대기)",
       "category": "gear",
       "width": 256,
@@ -499,7 +499,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mer_t2_idle.png",
+      "path": "char/gear/mer_t2_idle.webp",
       "name": "상인 T2 여행자 (대기)",
       "category": "gear",
       "width": 256,
@@ -508,7 +508,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mer_t3_idle.png",
+      "path": "char/gear/mer_t3_idle.webp",
       "name": "상인 T3 비단 (대기)",
       "category": "gear",
       "width": 256,
@@ -517,7 +517,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mer_t4_idle.png",
+      "path": "char/gear/mer_t4_idle.webp",
       "name": "상인 T4 왕실 거상 (대기)",
       "category": "gear",
       "width": 256,
@@ -526,7 +526,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mer_t5_idle.png",
+      "path": "char/gear/mer_t5_idle.webp",
       "name": "상인 T5 황금 제왕 (대기)",
       "category": "gear",
       "width": 256,
@@ -535,7 +535,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/arc_t2_atk.png",
+      "path": "char/gear/arc_t2_atk.webp",
       "name": "궁수 T2 사냥꾼 (공격)",
       "category": "gear",
       "width": 256,
@@ -544,7 +544,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/arc_t3_atk.png",
+      "path": "char/gear/arc_t3_atk.webp",
       "name": "궁수 T3 미스릴 (공격)",
       "category": "gear",
       "width": 256,
@@ -553,7 +553,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/arc_t4_atk.png",
+      "path": "char/gear/arc_t4_atk.webp",
       "name": "궁수 T4 폭풍 영웅 (공격)",
       "category": "gear",
       "width": 256,
@@ -562,7 +562,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/arc_t5_atk.png",
+      "path": "char/gear/arc_t5_atk.webp",
       "name": "궁수 T5 천공 (공격)",
       "category": "gear",
       "width": 256,
@@ -571,7 +571,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mer_t2_atk.png",
+      "path": "char/gear/mer_t2_atk.webp",
       "name": "상인 T2 여행자 (공격)",
       "category": "gear",
       "width": 256,
@@ -580,7 +580,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mer_t3_atk.png",
+      "path": "char/gear/mer_t3_atk.webp",
       "name": "상인 T3 비단 (공격)",
       "category": "gear",
       "width": 256,
@@ -589,7 +589,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mer_t4_atk.png",
+      "path": "char/gear/mer_t4_atk.webp",
       "name": "상인 T4 왕실 거상 (공격)",
       "category": "gear",
       "width": 256,
@@ -598,7 +598,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mer_t5_atk.png",
+      "path": "char/gear/mer_t5_atk.webp",
       "name": "상인 T5 황금 제왕 (공격)",
       "category": "gear",
       "width": 256,
@@ -607,7 +607,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/war_t2_idle.png",
+      "path": "char/gear/war_t2_idle.webp",
       "name": "전사 T2 강철 (대기)",
       "category": "gear",
       "width": 256,
@@ -616,7 +616,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/war_t3_idle.png",
+      "path": "char/gear/war_t3_idle.webp",
       "name": "전사 T3 미스릴 (대기)",
       "category": "gear",
       "width": 256,
@@ -625,7 +625,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/war_t4_idle.png",
+      "path": "char/gear/war_t4_idle.webp",
       "name": "전사 T4 태양 영웅 (대기)",
       "category": "gear",
       "width": 256,
@@ -634,7 +634,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/war_t5_idle.png",
+      "path": "char/gear/war_t5_idle.webp",
       "name": "전사 T5 드래곤 (대기)",
       "category": "gear",
       "width": 256,
@@ -643,7 +643,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mage_t2_idle.png",
+      "path": "char/gear/mage_t2_idle.webp",
       "name": "마법사 T2 견습 (대기)",
       "category": "gear",
       "width": 256,
@@ -652,7 +652,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mage_t3_idle.png",
+      "path": "char/gear/mage_t3_idle.webp",
       "name": "마법사 T3 별빛 (대기)",
       "category": "gear",
       "width": 256,
@@ -661,7 +661,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mage_t4_idle.png",
+      "path": "char/gear/mage_t4_idle.webp",
       "name": "마법사 T4 영웅 (대기)",
       "category": "gear",
       "width": 256,
@@ -670,7 +670,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mage_t5_idle.png",
+      "path": "char/gear/mage_t5_idle.webp",
       "name": "마법사 T5 은하수 (대기)",
       "category": "gear",
       "width": 256,
@@ -679,7 +679,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/war_t2_atk.png",
+      "path": "char/gear/war_t2_atk.webp",
       "name": "전사 T2 강철 (공격)",
       "category": "gear",
       "width": 256,
@@ -688,7 +688,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/war_t3_atk.png",
+      "path": "char/gear/war_t3_atk.webp",
       "name": "전사 T3 미스릴 (공격)",
       "category": "gear",
       "width": 256,
@@ -697,7 +697,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/war_t4_atk.png",
+      "path": "char/gear/war_t4_atk.webp",
       "name": "전사 T4 태양 영웅 (공격)",
       "category": "gear",
       "width": 256,
@@ -706,7 +706,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/war_t5_atk.png",
+      "path": "char/gear/war_t5_atk.webp",
       "name": "전사 T5 드래곤 (공격)",
       "category": "gear",
       "width": 256,
@@ -715,7 +715,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mage_t2_atk.png",
+      "path": "char/gear/mage_t2_atk.webp",
       "name": "마법사 T2 견습 (공격)",
       "category": "gear",
       "width": 256,
@@ -724,7 +724,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mage_t3_atk.png",
+      "path": "char/gear/mage_t3_atk.webp",
       "name": "마법사 T3 별빛 (공격)",
       "category": "gear",
       "width": 256,
@@ -733,7 +733,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mage_t4_atk.png",
+      "path": "char/gear/mage_t4_atk.webp",
       "name": "마법사 T4 영웅 (공격)",
       "category": "gear",
       "width": 256,
@@ -742,7 +742,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/mage_t5_atk.png",
+      "path": "char/gear/mage_t5_atk.webp",
       "name": "마법사 T5 은하수 (공격)",
       "category": "gear",
       "width": 256,
@@ -751,7 +751,7 @@
       "edited": false
     },
     {
-      "path": "icon/gear_wood_sword.png",
+      "path": "icon/gear_wood_sword.webp",
       "name": "나무 검",
       "category": "icon",
       "width": 128,
@@ -760,7 +760,7 @@
       "edited": false
     },
     {
-      "path": "icon/gear_steel_sword.png",
+      "path": "icon/gear_steel_sword.webp",
       "name": "강철 검",
       "category": "icon",
       "width": 128,
@@ -769,7 +769,7 @@
       "edited": false
     },
     {
-      "path": "icon/gear_mithril_staff.png",
+      "path": "icon/gear_mithril_staff.webp",
       "name": "미스릴 지팡이",
       "category": "icon",
       "width": 128,
@@ -778,7 +778,7 @@
       "edited": false
     },
     {
-      "path": "icon/gear_dragon_sword.png",
+      "path": "icon/gear_dragon_sword.webp",
       "name": "드래곤 대검",
       "category": "icon",
       "width": 128,
@@ -787,7 +787,7 @@
       "edited": false
     },
     {
-      "path": "icon/gear_cloth_tunic.png",
+      "path": "icon/gear_cloth_tunic.webp",
       "name": "모험가 천 옷",
       "category": "icon",
       "width": 128,
@@ -796,7 +796,7 @@
       "edited": false
     },
     {
-      "path": "icon/gear_steel_armor.png",
+      "path": "icon/gear_steel_armor.webp",
       "name": "강철 갑옷",
       "category": "icon",
       "width": 128,
@@ -805,7 +805,7 @@
       "edited": false
     },
     {
-      "path": "icon/gear_hero_helm.png",
+      "path": "icon/gear_hero_helm.webp",
       "name": "영웅 투구",
       "category": "icon",
       "width": 128,
@@ -814,7 +814,7 @@
       "edited": false
     },
     {
-      "path": "icon/gear_magic_ring.png",
+      "path": "icon/gear_magic_ring.webp",
       "name": "마법 반지",
       "category": "icon",
       "width": 128,
@@ -823,7 +823,7 @@
       "edited": false
     },
     {
-      "path": "icon/item_gold.png",
+      "path": "icon/item_gold.webp",
       "name": "골드 주머니",
       "category": "icon",
       "width": 128,
@@ -832,7 +832,7 @@
       "edited": false
     },
     {
-      "path": "icon/item_stone.png",
+      "path": "icon/item_stone.webp",
       "name": "강화석",
       "category": "icon",
       "width": 128,
@@ -841,7 +841,7 @@
       "edited": false
     },
     {
-      "path": "icon/item_potion.png",
+      "path": "icon/item_potion.webp",
       "name": "회복 물약",
       "category": "icon",
       "width": 128,
@@ -850,7 +850,7 @@
       "edited": false
     },
     {
-      "path": "icon/item_protect.png",
+      "path": "icon/item_protect.webp",
       "name": "보호 주문서",
       "category": "icon",
       "width": 128,
@@ -859,7 +859,7 @@
       "edited": false
     },
     {
-      "path": "icon/item_hint.png",
+      "path": "icon/item_hint.webp",
       "name": "힌트 스크롤",
       "category": "icon",
       "width": 128,
@@ -868,7 +868,7 @@
       "edited": false
     },
     {
-      "path": "icon/item_chest.png",
+      "path": "icon/item_chest.webp",
       "name": "보물상자 아이콘",
       "category": "icon",
       "width": 128,
@@ -877,7 +877,7 @@
       "edited": false
     },
     {
-      "path": "icon/item_stamp.png",
+      "path": "icon/item_stamp.webp",
       "name": "선생님 칭찬 도장",
       "category": "icon",
       "width": 128,
@@ -886,7 +886,7 @@
       "edited": false
     },
     {
-      "path": "icon/item_lock.png",
+      "path": "icon/item_lock.webp",
       "name": "자물쇠",
       "category": "icon",
       "width": 128,
@@ -895,7 +895,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_mushroom_idle.png",
+      "path": "monster/mon_mushroom_idle.webp",
       "name": "버섯 요정 (대기)",
       "category": "monster",
       "width": 256,
@@ -904,7 +904,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_scorpion_idle.png",
+      "path": "monster/mon_scorpion_idle.webp",
       "name": "사막 전갈 (대기)",
       "category": "monster",
       "width": 256,
@@ -913,7 +913,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_crystal_crab_idle.png",
+      "path": "monster/mon_crystal_crab_idle.webp",
       "name": "수정 게 (대기)",
       "category": "monster",
       "width": 256,
@@ -922,7 +922,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_eyeball_idle.png",
+      "path": "monster/mon_eyeball_idle.webp",
       "name": "마법사 외눈박이 (대기)",
       "category": "monster",
       "width": 256,
@@ -931,7 +931,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_yeti_idle.png",
+      "path": "monster/mon_yeti_idle.webp",
       "name": "아기 설인 (대기)",
       "category": "monster",
       "width": 256,
@@ -940,7 +940,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_lava_imp_idle.png",
+      "path": "monster/mon_lava_imp_idle.webp",
       "name": "용암 임프 (대기)",
       "category": "monster",
       "width": 256,
@@ -949,7 +949,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_mimic_idle.png",
+      "path": "monster/mon_mimic_idle.webp",
       "name": "보물상자 미믹 (대기)",
       "category": "monster",
       "width": 256,
@@ -958,7 +958,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_phantom_idle.png",
+      "path": "monster/mon_phantom_idle.webp",
       "name": "그림자 유령 기사 (대기)",
       "category": "monster",
       "width": 256,
@@ -967,7 +967,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_mouse_idle.png",
+      "path": "monster/mon_mouse_idle.webp",
       "name": "들쥐 (대기)",
       "category": "monster",
       "width": 256,
@@ -976,7 +976,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_slime_idle.png",
+      "path": "monster/mon_slime_idle.webp",
       "name": "초록 슬라임 (대기)",
       "category": "monster",
       "width": 256,
@@ -985,7 +985,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_boar_idle.png",
+      "path": "monster/mon_boar_idle.webp",
       "name": "가시 멧돼지 (대기)",
       "category": "monster",
       "width": 256,
@@ -994,7 +994,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_goblin_idle.png",
+      "path": "monster/mon_goblin_idle.webp",
       "name": "고블린 (대기)",
       "category": "monster",
       "width": 256,
@@ -1003,7 +1003,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_bat_idle.png",
+      "path": "monster/mon_bat_idle.webp",
       "name": "동굴 박쥐 (대기)",
       "category": "monster",
       "width": 256,
@@ -1012,7 +1012,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_skeleton_idle.png",
+      "path": "monster/mon_skeleton_idle.webp",
       "name": "해골 병사 (대기)",
       "category": "monster",
       "width": 256,
@@ -1021,7 +1021,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_golem_idle.png",
+      "path": "monster/mon_golem_idle.webp",
       "name": "바위 골렘 (대기)",
       "category": "monster",
       "width": 256,
@@ -1030,7 +1030,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_gargoyle_idle.png",
+      "path": "monster/mon_gargoyle_idle.webp",
       "name": "어둠 가고일 (대기)",
       "category": "monster",
       "width": 256,
@@ -1039,7 +1039,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_mouse_atk.png",
+      "path": "monster/mon_mouse_atk.webp",
       "name": "들쥐 (공격)",
       "category": "monster",
       "width": 256,
@@ -1048,7 +1048,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_slime_atk.png",
+      "path": "monster/mon_slime_atk.webp",
       "name": "초록 슬라임 (공격)",
       "category": "monster",
       "width": 256,
@@ -1057,7 +1057,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_boar_atk.png",
+      "path": "monster/mon_boar_atk.webp",
       "name": "가시 멧돼지 (공격)",
       "category": "monster",
       "width": 256,
@@ -1066,7 +1066,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_goblin_atk.png",
+      "path": "monster/mon_goblin_atk.webp",
       "name": "고블린 (공격)",
       "category": "monster",
       "width": 256,
@@ -1075,7 +1075,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_bat_atk.png",
+      "path": "monster/mon_bat_atk.webp",
       "name": "동굴 박쥐 (공격)",
       "category": "monster",
       "width": 256,
@@ -1084,7 +1084,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_skeleton_atk.png",
+      "path": "monster/mon_skeleton_atk.webp",
       "name": "해골 병사 (공격)",
       "category": "monster",
       "width": 256,
@@ -1093,7 +1093,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_golem_atk.png",
+      "path": "monster/mon_golem_atk.webp",
       "name": "바위 골렘 (공격)",
       "category": "monster",
       "width": 256,
@@ -1102,7 +1102,7 @@
       "edited": false
     },
     {
-      "path": "monster/mon_gargoyle_atk.png",
+      "path": "monster/mon_gargoyle_atk.webp",
       "name": "어둠 가고일 (공격)",
       "category": "monster",
       "width": 256,
@@ -1111,7 +1111,7 @@
       "edited": false
     },
     {
-      "path": "npc/npc_guild_master.png",
+      "path": "npc/npc_guild_master.webp",
       "name": "길드장",
       "category": "npc",
       "width": 256,
@@ -1120,7 +1120,7 @@
       "edited": false
     },
     {
-      "path": "npc/npc_blacksmith.png",
+      "path": "npc/npc_blacksmith.webp",
       "name": "대장장이",
       "category": "npc",
       "width": 256,
@@ -1129,7 +1129,7 @@
       "edited": false
     },
     {
-      "path": "npc/npc_boutique.png",
+      "path": "npc/npc_boutique.webp",
       "name": "코디 재단사",
       "category": "npc",
       "width": 256,
@@ -1138,7 +1138,7 @@
       "edited": false
     },
     {
-      "path": "npc/npc_priestess.png",
+      "path": "npc/npc_priestess.webp",
       "name": "전직 신전 사제",
       "category": "npc",
       "width": 256,
@@ -1147,7 +1147,7 @@
       "edited": false
     },
     {
-      "path": "npc/npc_ta_announcer.png",
+      "path": "npc/npc_ta_announcer.webp",
       "name": "타임어택 진행요원",
       "category": "npc",
       "width": 256,
@@ -1156,7 +1156,7 @@
       "edited": false
     },
     {
-      "path": "npc/npc_potion_shop.png",
+      "path": "npc/npc_potion_shop.webp",
       "name": "물약 상인",
       "category": "npc",
       "width": 256,
@@ -1165,7 +1165,7 @@
       "edited": false
     },
     {
-      "path": "npc/npc_teacher.png",
+      "path": "npc/npc_teacher.webp",
       "name": "학급 담당 선생님",
       "category": "npc",
       "width": 256,
@@ -1174,7 +1174,7 @@
       "edited": false
     },
     {
-      "path": "npc/npc_librarian.png",
+      "path": "npc/npc_librarian.webp",
       "name": "기억의 탑 사서",
       "category": "npc",
       "width": 256,
@@ -1183,7 +1183,7 @@
       "edited": false
     },
     {
-      "path": "pet/pet_slime.png",
+      "path": "pet/pet_slime.webp",
       "name": "아기 블루 슬라임",
       "category": "pet",
       "width": 128,
@@ -1192,7 +1192,7 @@
       "edited": false
     },
     {
-      "path": "pet/pet_cat.png",
+      "path": "pet/pet_cat.webp",
       "name": "치즈 고양이",
       "category": "pet",
       "width": 128,
@@ -1201,7 +1201,7 @@
       "edited": false
     },
     {
-      "path": "pet/pet_shiba.png",
+      "path": "pet/pet_shiba.webp",
       "name": "시바 강아지",
       "category": "pet",
       "width": 128,
@@ -1210,7 +1210,7 @@
       "edited": false
     },
     {
-      "path": "pet/pet_penguin.png",
+      "path": "pet/pet_penguin.webp",
       "name": "아기 펭귄",
       "category": "pet",
       "width": 128,
@@ -1219,7 +1219,7 @@
       "edited": false
     },
     {
-      "path": "pet/pet_owl.png",
+      "path": "pet/pet_owl.webp",
       "name": "지혜의 부엉이",
       "category": "pet",
       "width": 128,
@@ -1228,7 +1228,7 @@
       "edited": false
     },
     {
-      "path": "pet/pet_robot.png",
+      "path": "pet/pet_robot.webp",
       "name": "미니 픽셀 로봇",
       "category": "pet",
       "width": 128,
@@ -1237,7 +1237,7 @@
       "edited": false
     },
     {
-      "path": "pet/pet_dragon.png",
+      "path": "pet/pet_dragon.webp",
       "name": "아기 레드 드래곤",
       "category": "pet",
       "width": 128,
@@ -1246,7 +1246,7 @@
       "edited": false
     },
     {
-      "path": "pet/pet_phoenix.png",
+      "path": "pet/pet_phoenix.webp",
       "name": "황금 피닉스",
       "category": "pet",
       "width": 128,
@@ -1255,7 +1255,7 @@
       "edited": false
     },
     {
-      "path": "prop/prop_spring.png",
+      "path": "prop/prop_spring.webp",
       "name": "회복의 샘",
       "category": "prop",
       "width": 256,
@@ -1264,7 +1264,7 @@
       "edited": false
     },
     {
-      "path": "prop/prop_chest_closed.png",
+      "path": "prop/prop_chest_closed.webp",
       "name": "닫힌 보물상자",
       "category": "prop",
       "width": 256,
@@ -1273,7 +1273,7 @@
       "edited": false
     },
     {
-      "path": "prop/prop_chest_open.png",
+      "path": "prop/prop_chest_open.webp",
       "name": "열린 보물상자",
       "category": "prop",
       "width": 256,
@@ -1282,7 +1282,7 @@
       "edited": false
     },
     {
-      "path": "prop/prop_campfire.png",
+      "path": "prop/prop_campfire.webp",
       "name": "휴식 모닥불",
       "category": "prop",
       "width": 256,
@@ -1291,7 +1291,7 @@
       "edited": false
     },
     {
-      "path": "prop/prop_altar.png",
+      "path": "prop/prop_altar.webp",
       "name": "룬 축복 제단",
       "category": "prop",
       "width": 256,
@@ -1300,7 +1300,7 @@
       "edited": false
     },
     {
-      "path": "prop/prop_boss_portal.png",
+      "path": "prop/prop_boss_portal.webp",
       "name": "보스 포털 게이트",
       "category": "prop",
       "width": 256,
@@ -1309,7 +1309,7 @@
       "edited": false
     },
     {
-      "path": "prop/prop_trophy.png",
+      "path": "prop/prop_trophy.webp",
       "name": "타임어택 트로피",
       "category": "prop",
       "width": 256,
@@ -1318,7 +1318,7 @@
       "edited": false
     },
     {
-      "path": "prop/prop_mystery_cube.png",
+      "path": "prop/prop_mystery_cube.webp",
       "name": "황금 미스터리 큐브",
       "category": "prop",
       "width": 256,
@@ -1327,7 +1327,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_uniform_idle.png",
+      "path": "char/skin/sk_uniform_idle.webp",
       "name": "학급 교복 (대기)",
       "category": "skin",
       "width": 256,
@@ -1336,7 +1336,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_tracksuit_idle.png",
+      "path": "char/skin/sk_tracksuit_idle.webp",
       "name": "운동회 체육복 (대기)",
       "category": "skin",
       "width": 256,
@@ -1345,7 +1345,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_raincoat_idle.png",
+      "path": "char/skin/sk_raincoat_idle.webp",
       "name": "노란 우비 (대기)",
       "category": "skin",
       "width": 256,
@@ -1354,7 +1354,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_explorer_idle.png",
+      "path": "char/skin/sk_explorer_idle.webp",
       "name": "정글 탐험가 (대기)",
       "category": "skin",
       "width": 256,
@@ -1363,7 +1363,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_dino_idle.png",
+      "path": "char/skin/sk_dino_idle.webp",
       "name": "공룡 잠옷 (대기)",
       "category": "skin",
       "width": 256,
@@ -1372,7 +1372,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_cat_idle.png",
+      "path": "char/skin/sk_cat_idle.webp",
       "name": "치즈 고양이 후드 (대기)",
       "category": "skin",
       "width": 256,
@@ -1381,7 +1381,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_bunny_idle.png",
+      "path": "char/skin/sk_bunny_idle.webp",
       "name": "분홍 토끼 파자마 (대기)",
       "category": "skin",
       "width": 256,
@@ -1390,7 +1390,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_bear_idle.png",
+      "path": "char/skin/sk_bear_idle.webp",
       "name": "곰돌이 점퍼 (대기)",
       "category": "skin",
       "width": 256,
@@ -1399,7 +1399,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_astronaut_idle.png",
+      "path": "char/skin/sk_astronaut_idle.webp",
       "name": "우주비행사 (대기)",
       "category": "skin",
       "width": 256,
@@ -1408,7 +1408,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_hanbok_idle.png",
+      "path": "char/skin/sk_hanbok_idle.webp",
       "name": "전통 한복 (대기)",
       "category": "skin",
       "width": 256,
@@ -1417,7 +1417,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_ninja_idle.png",
+      "path": "char/skin/sk_ninja_idle.webp",
       "name": "그림자 닌자 (대기)",
       "category": "skin",
       "width": 256,
@@ -1426,7 +1426,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_pirate_idle.png",
+      "path": "char/skin/sk_pirate_idle.webp",
       "name": "해적 선장 (대기)",
       "category": "skin",
       "width": 256,
@@ -1435,7 +1435,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_leek_idle.png",
+      "path": "char/skin/sk_leek_idle.webp",
       "name": "대파 검사 (대기)",
       "category": "skin",
       "width": 256,
@@ -1444,7 +1444,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_carrot_idle.png",
+      "path": "char/skin/sk_carrot_idle.webp",
       "name": "당근 궁수 (대기)",
       "category": "skin",
       "width": 256,
@@ -1453,7 +1453,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_math_king_idle.png",
+      "path": "char/skin/sk_math_king_idle.webp",
       "name": "황금 수학왕 (대기)",
       "category": "skin",
       "width": 256,
@@ -1462,7 +1462,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_demon_conq_idle.png",
+      "path": "char/skin/sk_demon_conq_idle.webp",
       "name": "마왕 정복자 (대기)",
       "category": "skin",
       "width": 256,
@@ -1471,7 +1471,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/novice_t1_idle.png",
+      "path": "char/gear/novice_t1_idle.webp",
       "name": "초보자 T1 (대기)",
       "category": "gear",
       "width": 256,
@@ -1480,7 +1480,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_chef_idle.png",
+      "path": "char/skin/sk_chef_idle.webp",
       "name": "꼬마 셰프 (대기)",
       "category": "skin",
       "width": 256,
@@ -1489,7 +1489,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_painter_idle.png",
+      "path": "char/skin/sk_painter_idle.webp",
       "name": "꼬마 화가 (대기)",
       "category": "skin",
       "width": 256,
@@ -1498,7 +1498,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_magic_student_idle.png",
+      "path": "char/skin/sk_magic_student_idle.webp",
       "name": "마법학교 학생 (대기)",
       "category": "skin",
       "width": 256,
@@ -1507,7 +1507,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_penguin_idle.png",
+      "path": "char/skin/sk_penguin_idle.webp",
       "name": "펭귄 수트 (대기)",
       "category": "skin",
       "width": 256,
@@ -1516,7 +1516,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_cyber_knight_idle.png",
+      "path": "char/skin/sk_cyber_knight_idle.webp",
       "name": "네온 사이버 기사 (대기)",
       "category": "skin",
       "width": 256,
@@ -1525,7 +1525,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_speedrunner_idle.png",
+      "path": "char/skin/sk_speedrunner_idle.webp",
       "name": "빛의 스피드러너 (대기)",
       "category": "skin",
       "width": 256,
@@ -1534,7 +1534,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_grand_sage_idle.png",
+      "path": "char/skin/sk_grand_sage_idle.webp",
       "name": "지혜의 대현자 (대기)",
       "category": "skin",
       "width": 256,
@@ -1543,7 +1543,7 @@
       "edited": false
     },
     {
-      "path": "char/gear/novice_t1_atk.png",
+      "path": "char/gear/novice_t1_atk.webp",
       "name": "초보자 T1 (공격)",
       "category": "gear",
       "width": 256,
@@ -1552,7 +1552,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_uniform_atk.png",
+      "path": "char/skin/sk_uniform_atk.webp",
       "name": "학급 교복 (공격)",
       "category": "skin",
       "width": 256,
@@ -1561,7 +1561,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_dino_atk.png",
+      "path": "char/skin/sk_dino_atk.webp",
       "name": "공룡 잠옷 (공격)",
       "category": "skin",
       "width": 256,
@@ -1570,7 +1570,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_cat_atk.png",
+      "path": "char/skin/sk_cat_atk.webp",
       "name": "치즈 고양이 후드 (공격)",
       "category": "skin",
       "width": 256,
@@ -1579,7 +1579,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_astronaut_atk.png",
+      "path": "char/skin/sk_astronaut_atk.webp",
       "name": "우주비행사 (공격)",
       "category": "skin",
       "width": 256,
@@ -1588,7 +1588,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_ninja_atk.png",
+      "path": "char/skin/sk_ninja_atk.webp",
       "name": "그림자 닌자 (공격)",
       "category": "skin",
       "width": 256,
@@ -1597,7 +1597,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_leek_atk.png",
+      "path": "char/skin/sk_leek_atk.webp",
       "name": "대파 검사 (공격)",
       "category": "skin",
       "width": 256,
@@ -1606,7 +1606,7 @@
       "edited": false
     },
     {
-      "path": "char/skin/sk_math_king_atk.png",
+      "path": "char/skin/sk_math_king_atk.webp",
       "name": "황금 수학왕 (공격)",
       "category": "skin",
       "width": 256,
@@ -1615,7 +1615,7 @@
       "edited": false
     },
     {
-      "path": "vfx/vfx_slash_basic.png",
+      "path": "vfx/vfx_slash_basic.webp",
       "name": "기본 검기",
       "category": "vfx",
       "width": 256,
@@ -1624,7 +1624,7 @@
       "edited": false
     },
     {
-      "path": "vfx/vfx_slash_fire.png",
+      "path": "vfx/vfx_slash_fire.webp",
       "name": "화염 참격",
       "category": "vfx",
       "width": 256,
@@ -1633,7 +1633,7 @@
       "edited": false
     },
     {
-      "path": "vfx/vfx_fireball.png",
+      "path": "vfx/vfx_fireball.webp",
       "name": "마법 화염구",
       "category": "vfx",
       "width": 256,
@@ -1642,7 +1642,7 @@
       "edited": false
     },
     {
-      "path": "vfx/vfx_meteor.png",
+      "path": "vfx/vfx_meteor.webp",
       "name": "아케인 메테오 폭발",
       "category": "vfx",
       "width": 256,
@@ -1651,7 +1651,7 @@
       "edited": false
     },
     {
-      "path": "vfx/vfx_wind_arrow.png",
+      "path": "vfx/vfx_wind_arrow.webp",
       "name": "바람 화살 궤적",
       "category": "vfx",
       "width": 256,
@@ -1660,7 +1660,7 @@
       "edited": false
     },
     {
-      "path": "vfx/vfx_coin_burst.png",
+      "path": "vfx/vfx_coin_burst.webp",
       "name": "골드 코인 폭발",
       "category": "vfx",
       "width": 256,
@@ -1669,7 +1669,7 @@
       "edited": false
     },
     {
-      "path": "vfx/vfx_shield.png",
+      "path": "vfx/vfx_shield.webp",
       "name": "마력 육각 방어막",
       "category": "vfx",
       "width": 256,
@@ -1678,7 +1678,7 @@
       "edited": false
     },
     {
-      "path": "vfx/vfx_crit_spark.png",
+      "path": "vfx/vfx_crit_spark.webp",
       "name": "치명타 히트 스파크",
       "category": "vfx",
       "width": 256,
