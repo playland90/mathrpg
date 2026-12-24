@@ -38,7 +38,10 @@
     (function () {
       var f = document.getElementById('game'), w = document.getElementById('wait');
       var t = setTimeout(function () { w.className = 'slow'; }, 25000);
-      f.addEventListener('load', function () { clearTimeout(t); f.className = 'on'; w.style.display = 'none'; try { f.focus(); } catch (e) {} });
+      f.addEventListener('load', function () { clearTimeout(t); f.className = 'on'; w.style.display = 'none'; try { f.focus(); } catch (e) {}
+        // 막 열린 직후에는 키보드가 넘어가지 않을 때가 있어 조금 뒤에 한 번 더 넘긴다
+        setTimeout(function () { try { f.blur(); f.focus(); } catch (e) {} }, 400);
+      });
       f.src = GAME;
       // 다른 곳을 눌렀다 돌아와도 방향키와 숫자키가 게임으로 가게 한다
       window.addEventListener('focus', function () { setTimeout(function () { try { f.focus(); } catch (e) {} }, 0); });
